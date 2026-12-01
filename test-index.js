@@ -3,7 +3,7 @@ import { computeScale, VIRTUAL_W, VIRTUAL_H } from './core-screen.js';
 import { Input, DEADZONE } from './core-input.js';
 import { t, setLang, getLang, createFps } from './core-debug.js';
 
-const FILES = [];
+const FILES = ['./test-hex.js'];
 const tests = [];
 
 export function test(name, fn) { tests.push({ name, fn }); }
